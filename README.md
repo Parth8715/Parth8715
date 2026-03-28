@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Parth!
+# 👋 Hi, I'm Parth
 
 > B.Tech CSE 4th Year | AI/ML Developer | Python Enthusiast
 
